@@ -7,8 +7,8 @@ TekkitRestrict Stats
 
 MCStats
 
-Author: Taeir (taeirdev@gmail.com)
-Former Author: DreadEnd (dreadslicer@gmail.com)
+Author: DreadEnd (eternialogic@gmail.com)
+Contributor: Taeir (taeirdev@gmail.com)
 Features
 Crash Prevention
 
